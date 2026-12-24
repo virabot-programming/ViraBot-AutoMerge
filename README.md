@@ -224,4 +224,152 @@ Your support helps the project grow!
 
 Made with ❤️ by **ViraBot Programming**
 
+---
+
+## 🚀 Getting Started
+
+ViraBot AutoMerge is a GitHub Actions-based project
+for experimenting with pull request automation.
+
+### Step 1: Fork the Repository
+
+Fork this repository to your GitHub account.
+
+### Step 2: Create a Branch
+
+Create a new branch for your contribution.
+
+Use a descriptive branch name, such as:
+
+`docs/improve-documentation`
+
+### Step 3: Make Your Changes
+
+Make a meaningful improvement to the project.
+
+Examples include:
+
+- Fixing documentation errors
+- Improving existing code
+- Adding useful documentation
+- Fixing reported bugs
+
+### Step 4: Open a Pull Request
+
+Submit your changes through a Pull Request.
+
+Provide a clear title and description explaining
+what you changed and why.
+
+### Step 5: Check GitHub Actions
+
+Open the Actions tab to review the workflow results.
+
+The automation behavior depends on the repository's
+workflow configuration and permissions.
+
+---
+
+## 🤖 Understanding AutoMerge
+
+Automated pull request merging can help reduce
+repetitive repository maintenance tasks.
+
+However, automatic merging must be configured
+carefully to protect the repository.
+
+Before relying on automation, review:
+
+1. Workflow trigger events
+2. Required GitHub permissions
+3. Pull request eligibility conditions
+4. Required status checks
+5. Branch protection rules
+6. Merge configuration
+
+Not every Pull Request is guaranteed to merge.
+
+The actual behavior is determined by the workflow
+files inside `.github/workflows/`.
+
+---
+
+## 🔐 Security Guidelines
+
+Repository automation should follow security
+best practices.
+
+### Protect Sensitive Information
+
+Never commit:
+
+- Personal access tokens
+- Passwords
+- Private API keys
+- Authentication credentials
+- Sensitive configuration files
+
+### Review Workflow Permissions
+
+Grant GitHub Actions only the permissions
+required to complete their tasks.
+
+Avoid unnecessary write permissions.
+
+### Protect Important Branches
+
+Use appropriate repository rules to prevent
+unauthorized or accidental changes.
+
+### Review External Contributions
+
+Automated workflows should not blindly trust
+code submitted by external contributors.
+
+Review the workflow's security implications
+before enabling automatic merging.
+
+### Keep Dependencies Updated
+
+Regularly review third-party actions
+and dependencies used by the workflows.
+
+---
+
+## 🛠️ Troubleshooting
+
+### Workflow Does Not Start
+
+Check the following:
+
+- GitHub Actions is enabled.
+- The workflow file exists.
+- The configured trigger matches the event.
+- The workflow configuration is valid.
+
+### Pull Request Is Not Merged
+
+Possible causes include:
+
+- Missing permissions
+- Required checks not passing
+- Branch protection restrictions
+- Merge conflicts
+- Unmet workflow conditions
+
+Review the workflow logs for details.
+
+### Permission Errors
+
+Check the repository's GitHub Actions permissions
+and the permissions declared in the workflow.
+
+Use the minimum permissions necessary.
+
+---
+
+## 🤝 Responsible Contributions
+
+We welcome meaningful contributions
+
 </div>
